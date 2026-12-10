@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Inframax Buildcon | Civil Construction, RCC Buildings & Solar, Kharagpur</title>
+<meta name="claude:search" content="Company website for Inframax Buildcon, a civil engineering contractor in Kharagpur, West Bengal. Covers RCC buildings, roads, water works, repairs and solar PV installation, with how they work and a contact form. Blue, angular layout.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14104f;--royal:#0a2fa8;--sky:#d6e8fb;--bg:#fff;--text:#1e2238;--muted:#566079;--line:#d5dcea;--card:#f3f7fd;--on-dark:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#0b0a2e;--royal:#6f8dff;--sky:#1a2347;--bg:#0e1020;--text:#e8ecfa;--muted:#a3adc7;--line:#2a3150;--card:#151a30}}
+:root[data-theme="dark"]{--ink:#0b0a2e;--royal:#6f8dff;--sky:#1a2347;--bg:#0e1020;--text:#e8ecfa;--muted:#a3adc7;--line:#2a3150;--card:#151a30}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 Montserrat,system-ui,sans-serif}
+h1,h2,h3{line-height:1.1;margin:0}a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}.brand img{display:block;background:#fff;padding:2px;height:57px;width:auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.04em;text-decoration:none;color:var(--royal)}
+.nav nav{display:flex;gap:22px;font-size:14px;font-weight:500}.nav nav a{text-decoration:none;color:var(--muted)}.nav nav a:hover{color:var(--royal)}
+.btn{display:inline-block;background:var(--royal);color:#fff;padding:13px 24px;font-weight:600;text-decoration:none;border:0;font:600 15px Montserrat,sans-serif;cursor:pointer}
+:root[data-theme="dark"] .btn{color:#0b0a2e}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#0b0a2e}}
+.btn.alt{background:transparent;color:var(--on-dark);box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #f0a8ff;outline-offset:2px}
+.hero{background:var(--ink);color:var(--on-dark);clip-path:polygon(0 0,100% 0,100% calc(100% - 64px),0 100%);padding:84px 0 150px}
+.hero h1{font-size:clamp(44px,11vw,116px);font-weight:800;letter-spacing:-.02em;color:#fff}
+.hero h1 span{display:block;color:#8fb0ff}
+.hero p{max-width:540px;font-size:18px;color:#d3dcf7;margin:26px 0 30px}
+.hero .row{display:flex;gap:14px;flex-wrap:wrap}
+.tag{font-weight:600;color:#b9c8f5;margin:0 0 18px;font-size:15px}
+section{padding:72px 0}
+h2{font-size:clamp(28px,5vw,42px);font-weight:800;color:var(--royal);margin-bottom:12px}
+.lead{max-width:640px;color:var(--muted);margin:0 0 36px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{background:var(--card);padding:26px;border-left:5px solid var(--royal)}
+.card h3{font-size:19px;margin-bottom:8px}.card p{margin:0;color:var(--muted);font-size:15px}
+.big{display:grid;gap:30px;grid-template-columns:1fr 1fr;align-items:start}
+.big ul{margin:0;padding-left:20px;color:var(--muted)}.big li{margin:6px 0}
+.band{background:var(--sky);clip-path:polygon(0 48px,100% 0,100% 100%,0 100%);padding:110px 0 80px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:48px 1fr;gap:14px;padding:18px 0;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);font-weight:800;font-size:28px;color:var(--royal)}
+.steps b{display:block}.steps span{color:var(--muted);font-size:15px}
+.two{display:grid;gap:30px;grid-template-columns:1fr 1fr}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.pills li{background:var(--card);border:1px solid var(--line);padding:6px 13px;font-size:14px}
+.contact{background:var(--ink);color:#fff;clip-path:polygon(0 56px,100% 0,100% 100%,0 100%);padding:120px 0 70px}
+.contact h2{color:#fff}.contact .lead{color:#c3cdee}
+form{display:grid;gap:12px}
+label{font-size:14px;font-weight:600}
+input,textarea,select{width:100%;padding:12px;font:400 15px Montserrat,sans-serif;border:1px solid #4a5290;background:#fff;color:#14104f;margin-top:4px}
+.cinfo p{margin:0 0 14px;color:#d3dcf7}.cinfo b{display:block;color:#fff}
+footer{background:#0b0a2e;color:#9aa6cf;font-size:13px;padding:22px 0 30px}
+@media(max-width:760px){.nav nav{display:none}.big,.two{grid-template-columns:1fr}.hero{padding:56px 0 120px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top" aria-label="Inframax Buildcon home"><img src="data:image/png;base64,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" alt="Inframax Buildcon logo" width="62" height="57"></a>
+<nav><a href="#services">Services</a><a href="#solar">Solar</a><a href="#process">How we work</a><a href="#clients">Clients</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<p class="tag">Kharagpur, West Medinipur, West Bengal</p>
+<h1>INFRAMAX <span>BUILDCON</span></h1>
+<p>Civil construction, RCC buildings and solar installation, built to the specification you tendered and handed over complete.</p>
+<div class="row"><a class="btn" href="#contact">Request a quote</a><a class="btn alt" href="#services">See our services</a></div>
+</div></div>
+
+<section id="about"><div class="wrap">
+<h2>One firm from foundation to rooftop</h2>
+<p class="lead">Inframax Buildcon executes general civil works, RCC building construction and solar PV installation for government engineering departments and private clients. Every project is built to its sanctioned drawings, supervised by qualified site engineers and documented so measurement and billing hold up to departmental scrutiny.</p>
+<div class="grid">
+<div class="card"><h3>Civil and structural</h3><p>General civil works, RCC structures, roads, drains and allied infrastructure.</p></div>
+<div class="card"><h3>Buildings</h3><p>Institutional, commercial, industrial and residential buildings, foundation to finishing.</p></div>
+<div class="card"><h3>Solar EPC</h3><p>Design, supply, installation and commissioning of rooftop and ground-mounted solar.</p></div>
+</div></div></section>
+
+<section id="services" style="padding-top:0"><div class="wrap">
+<h2>What we build</h2>
+<p class="lead">Hire us for a single trade, a full item-rate contract or complete turnkey delivery.</p>
+<div class="grid">
+<div class="card"><h3>RCC and structural work</h3><p>Foundations, columns, beams, slabs, retaining walls, water tanks and full RCC frames with controlled concreting.</p></div>
+<div class="card"><h3>Building construction</h3><p>Brickwork, plaster, flooring, joinery, waterproofing, painting and complete interior finishing.</p></div>
+<div class="card"><h3>Roads and infrastructure</h3><p>Village and approach roads, bituminous and concrete surfacing, culverts, drains, kerbs and paver blocks.</p></div>
+<div class="card"><h3>Water and sanitation</h3><p>Pipeline laying, overhead and underground reservoirs, pump houses, sewerage lines and septic systems.</p></div>
+<div class="card"><h3>Repair, retrofit and maintenance</h3><p>Crack treatment, structural strengthening, waterproofing, renovation and annual maintenance contracts.</p></div>
+<div class="card"><h3>Solar PV installation</h3><p>Rooftop and ground-mounted systems, from structure fabrication to net-metering and commissioning.</p></div>
+</div></div></section>
+
+<div class="band" id="solar"><div class="wrap">
+<h2>Solar, with the civil work included</h2>
+<p class="lead" style="color:var(--text)">Because the same firm handles the roof and the array, structural loading and waterproofing are settled before installation starts.</p>
+<div class="big">
+<div><h3>System types</h3><ul><li>On-grid rooftop systems</li><li>Off-grid with battery storage</li><li>Hybrid systems with backup</li><li>Ground-mounted arrays and solar sheds</li><li>Solar water pumping and street lighting</li></ul></div>
+<div><h3>Handled under one contract</h3><ul><li>Site survey, shadow analysis and system sizing</li><li>Mounting structure, cabling, earthing and inverter commissioning</li><li>DISCOM application and net-metering coordination</li><li>Subsidy documentation support, where applicable</li><li>Roof assessment, waterproofing and rooftop access work</li></ul></div>
+</div></div></div>
+
+<section id="process"><div class="wrap">
+<h2>How every project runs</h2>
+<p class="lead">The same documented sequence applies to a departmental contract or a private turnkey building.</p>
+<ol class="steps">
+<li><div><b>Enquiry and site assessment</b><span>We study the tender or brief and visit the site before any price is offered.</span></div></li>
+<li><div><b>Estimation and tendering</b><span>Quantities, rates against the schedule of rates, and a compliant offer with required documents.</span></div></li>
+<li><div><b>Award, planning and mobilisation</b><span>Bar chart programme, material schedule and manpower plan; site set up.</span></div></li>
+<li><div><b>Execution and supervision</b><span>Layer-by-layer work against approved drawings, with daily records and resident engineers.</span></div></li>
+<li><div><b>Quality checks and measurement</b><span>Cube tests, reinforcement checks and stage inspections, with joint measurement.</span></div></li>
+<li><div><b>Billing and certification</b><span>Running bills with test reports and abstracts, certified progressively.</span></div></li>
+<li><div><b>Handover and defect liability</b><span>Completion certificate, as-built records and warranties, then defect attention through the liability period.</span></div></li>
+</ol></div></section>
+
+<section id="clients" style="padding-top:0"><div class="wrap two">
+<div><h2>Who we work for</h2>
+<p class="lead" style="margin-bottom:12px">We work as a contractor for government departments and as a direct partner for private clients.</p>
+<h3 style="font-size:17px">Public sector</h3>
+<ul class="pills"><li>PWD</li><li>PHED</li><li>Zilla Parishad and Panchayat Samiti</li><li>Municipalities</li><li>Irrigation and Waterways</li><li>Rural Development</li><li>Housing boards</li></ul></div>
+<div><h2>Why clients return</h2>
+<ul style="padding-left:20px;color:var(--muted);margin:0">
+<li><b style="color:var(--text)">Single-point responsibility.</b> Civil, structural and solar under one contract.</li>
+<li><b style="color:var(--text)">Specification discipline.</b> We build to the tendered drawing; substitutions are proposed formally.</li>
+<li><b style="color:var(--text)">Qualified supervision.</b> Levels, steel and concrete checked before each stage closes.</li>
+<li><b style="color:var(--text)">Departmental documentation.</b> Measurement books, test reports and bills in the format departments expect.</li>
+<li><b style="color:var(--text)">Local strength.</b> Quick mobilisation in semi-urban and rural locations.</li>
+</ul>
+<h3 style="font-size:17px;margin-top:22px">Private sector</h3>
+<ul class="pills"><li>Companies and factories</li><li>Schools and hospitals</li><li>Hotels and resorts</li><li>Developers</li><li>Home owners</li></ul></div>
+</div></section>
+
+<div class="contact" id="contact"><div class="wrap two">
+<div class="cinfo"><h2>Discuss your project</h2>
+<p class="lead">Tell us what you need built and we will come back with a detailed offer. Registration and enlistment documents are available on request.</p>
+<p><b>Phone</b><a href="tel:+919732727258">+91 97327 27258</a></p>
+<p><b>Email</b><a href="mailto:inframaxbuildcon@gmail.com">inframaxbuildcon@gmail.com</a></p>
+<p><b>Address</b>Kharagpur, West Medinipur, West Bengal 721306</p></div>
+<form id="f">
+<label>Your name<input name="n" required autocomplete="name"></label>
+<label>Phone<input name="p" type="tel" required autocomplete="tel"></label>
+<label>Type of work<select name="t"><option>RCC / building construction</option><option>Roads and infrastructure</option><option>Water and sanitation</option><option>Solar installation</option><option>Repair and maintenance</option><option>Other</option></select></label>
+<label>Project details<textarea name="d" rows="4"></textarea></label>
+<button class="btn" type="submit">Send enquiry by email</button>
+<p id="note" style="margin:0;font-size:13px;color:#c3cdee" role="status"></p>
+</form></div></div>
+</main>
+
+<footer><div class="wrap">Inframax Buildcon. Building Tomorrow's Infrastructure. &copy; Inframax Buildcon. All rights reserved.</div></footer>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=e.target;
+var body='Name: '+f.n.value+'\nPhone: '+f.p.value+'\nType of work: '+f.t.value+'\n\n'+f.d.value;
+document.getElementById('note').textContent='Opening your email app to send the enquiry.';
+location.href='mailto:inframaxbuildcon@gmail.com?subject='+encodeURIComponent('Project enquiry from '+f.n.value)+'&body='+encodeURIComponent(body);});
+</script>
+</body>
+</html>
